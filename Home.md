@@ -1,6 +1,9 @@
 # lab5 
 
 Created login and registration pages for the existing users and the registration page for new users:
+
+![](https://github.com/Prathyushanomula/lab5/blob/master/documentation/sc4.png)
+
 * Create REST services for CRUD operation in MongoDB for any service.
 * Use this REST services and create Web Application which should have following features:
 (i)Page display the details according to selected use case.
