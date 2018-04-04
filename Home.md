@@ -11,6 +11,8 @@ Created login and registration pages for the existing users and the registration
 
 I have used Youtube Data Api to display the corresponding youtube videos depending on the keyword or text searched by the user. These details will be stored, retrieved, updated and deleted in MLAB database.
 
+Here the 10 most trending Youtube videos will be displayed of the searched keyword entered by the user.
+
 ![](https://github.com/Prathyushanomula/lab5/blob/master/documentation/n0.PNG)
 
 ![](https://github.com/Prathyushanomula/lab5/blob/master/documentation/search.PNG)
